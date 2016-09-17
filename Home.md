@@ -16,3 +16,7 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 <br />\#Qassam (Hammas military wing)
 <br />\#incarceration (civil rights violations by existing regimes)
 <br />The top 50 hashtags that predict ISIS support were mostly about support for the Arab Spring, opposition to Middle-Eastern regimes, concern about civil rights violations.
+
+## Links
+<br />https://www.kaggle.com/thills/d/kzaman/how-isis-uses-twitter/isis-keywords/code
+<br />https://datascienceprojects.wordpress.com/2016/07/31/using-statistics-to-detect-isis-sympathizers-on-twitter/
