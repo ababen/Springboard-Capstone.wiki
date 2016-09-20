@@ -19,6 +19,19 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 * My hypothesis is that ISIS sentiment becomes more aggressive as the possibility of Trump to become president becomes higher.
 * I want to do a cross-sentiment analysis between data sets on GOP Debate Twitter Sentiment AND ISIS Twitter, to see how ISIS reacts to the possibility of Trump being elected.
 
+## What I've Learned On The Way
+* Scikit-learn is machine learning in Python, efficient tool for data mining and analysis.
+* This is what a feature vector looks like:  
+
+>Your vocabulary size is 5. So the vector will have 5 dimensions...  
+>-------------------------------------------------
+>| - cat - | - dog - | - hate - | - mat - | - sat - |
+>-------------------------------------------------
+>
+>Let's fit our documents in the transform:-
+>D1 : [ 1, 0, 0, 1, 1]
+>D2 : [ 1, 1, 1, 0, 0]
+
 ## The Plan
 1. Calculate sentiment for each tweet
     a. Keywords from dictionaries for positive/neutral/negative words.
@@ -29,13 +42,13 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 * Simple example on Sentiment Analysis w/ Machine Learning in R: https://www.r-bloggers.com/sentiment-analysis-with-machine-learning-in-r/
 
 
-<br />Top 5 future ISIS supporter hashtags (translated)
-<br />\#remembrance (One of the relatively-few religion-related terms used by future ISIS supporters)
-<br />\#the_free_25 (a reference to the January 25th 2011 Egyptian uprising)
-<br />\#Gaddafi (opposition to the Libyan dictator)
-<br />\#Qassam (Hammas military wing)
-<br />\#incarceration (civil rights violations by existing regimes)
-<br />The top 50 hashtags that predict ISIS support were mostly about support for the Arab Spring, opposition to Middle-Eastern regimes, concern about civil rights violations.
+# Top 5 future ISIS supporter hashtags (translated)
+* #remembrance (One of the relatively-few religion-related terms used by future ISIS supporters)
+* #the_free_25 (a reference to the January 25th 2011 Egyptian uprising)
+* #Gaddafi (opposition to the Libyan dictator)
+* #Qassam (Hammas military wing)
+* #incarceration (civil rights violations by existing regimes)
+* The top 50 hashtags that predict ISIS support were mostly about support for the Arab Spring, opposition to Middle-Eastern regimes, concern about civil rights violations.
 
 ## Ideas
 * Create list of all words which need to be standardized.
