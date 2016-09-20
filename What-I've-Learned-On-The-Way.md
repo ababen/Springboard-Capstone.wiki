@@ -1,0 +1,1 @@
+How to do sentiment analysis: https://www.r-bloggers.com/sentiment-analysis-with-machine-learning-in-r/
