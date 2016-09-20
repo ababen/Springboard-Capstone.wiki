@@ -37,6 +37,12 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 <br />\#incarceration (civil rights violations by existing regimes)
 <br />The top 50 hashtags that predict ISIS support were mostly about support for the Arab Spring, opposition to Middle-Eastern regimes, concern about civil rights violations.
 
+## Ideas
+* Create list of all words which need to be standardized.
+* Figure out how to apply the dictionaries which already exist.
+* Is there a list of twitter/internet jargon which can be converted to dictionary text?
+* Figure out if I can get the Google Jigsaw (http://www.refinery29.com/2016/09/122793/google-jigsaw-isis)
+
 ## Links
 <br />https://www.kaggle.com/thills/d/kzaman/how-isis-uses-twitter/isis-keywords/code
 <br />https://datascienceprojects.wordpress.com/2016/07/31/using-statistics-to-detect-isis-sympathizers-on-twitter/
