@@ -11,6 +11,7 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 
 ## Questions To Answer Through Analysis
 * Do successful or unsuccessful attacks affect sentiment?
+* What can I learn from ISIS #hashtag campaigns?
 
 ## The Plan
 1. Calculate sentiment for each tweet
