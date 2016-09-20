@@ -35,3 +35,6 @@ What does "clustering analysis" on terms mean?
 ## Links
 <br />https://www.kaggle.com/thills/d/kzaman/how-isis-uses-twitter/isis-keywords/code
 <br />https://datascienceprojects.wordpress.com/2016/07/31/using-statistics-to-detect-isis-sympathizers-on-twitter/
+<br />https://cran.r-project.org/web/packages/tm/index.html
+<br />https://regex101.com/
+<br />http://regexr.com/
