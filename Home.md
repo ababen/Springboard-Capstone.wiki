@@ -9,6 +9,17 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 \#CalamityWillBefallUS
 \#AMessageFromISIStoUS
 
+## Questions To Answer Through Analysis
+* Do successful or unsuccessful attacks affect sentiment?
+
+## The Plan
+1. Calculate sentiment for each tweet
+    a. Keywords from dictionaries for positive/neutral/negative words.
+2. Add up sentiment over a time
+3. Plot time series - build a time series around time of attacks.
+
+What does "clustering analysis" on terms mean?
+
 ## Sentiment Analysis
 * Simple example on Sentiment Analysis w/ Machine Learning in R: https://www.r-bloggers.com/sentiment-analysis-with-machine-learning-in-r/
 
