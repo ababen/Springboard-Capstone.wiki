@@ -9,6 +9,10 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 \#CalamityWillBefallUS
 \#AMessageFromISIStoUS
 
+## Questions For Instructor
+* What does "clustering analysis" on terms mean?
+* Database of ISIS/ISIL attacks I've found is up-to 2015, however I only have 853 tweets in 2015, and 16,557 in 2016. Is that enough data for Machine Learning and Time Series analysis?
+
 ## Questions To Answer Through Analysis
 * Do successful or unsuccessful attacks affect sentiment?
 * What can I learn from ISIS #hashtag campaigns?
@@ -18,8 +22,6 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
     a. Keywords from dictionaries for positive/neutral/negative words.
 2. Add up sentiment over a time
 3. Plot time series - build a time series around time of attacks.
-
-What does "clustering analysis" on terms mean?
 
 ## Sentiment Analysis
 * Simple example on Sentiment Analysis w/ Machine Learning in R: https://www.r-bloggers.com/sentiment-analysis-with-machine-learning-in-r/
