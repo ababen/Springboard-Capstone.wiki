@@ -16,6 +16,8 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 ## Questions To Answer Through Analysis
 * Do successful or unsuccessful attacks affect sentiment?
 * What can I learn from ISIS #hashtag campaigns?
+* My hypothesis is that ISIS sentiment becomes more aggressive as the possibility of Trump to become president becomes higher.
+* I want to do a cross-sentiment analysis between data sets on GOP Debate Twitter Sentiment AND ISIS Twitter, to see how ISIS reacts to the possibility of Trump being elected.
 
 ## The Plan
 1. Calculate sentiment for each tweet
