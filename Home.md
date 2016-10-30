@@ -41,7 +41,8 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 * Polarity of a word
 * Network of words
 * Clustering analysis on terms
-* Levenshtein Distance/Jacobian distance
+* Levenshtein - I do not understand how it would be helpful since from what I understand it measures the distance of how similar the words are based on the string, without taking meaning into consideration.
+* Jacobian - from a brief search seems to be rooted in derivative transformation, which as well doesn't take the meaning of the word into consideration.
 * ​Hiercha - amount of clusters.
 * ​Dendrogram - appear very dense. need to cut the roots of the tree, to get a better visualization
 * What is "k-means"
