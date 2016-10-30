@@ -12,12 +12,14 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 ## Questions For Instructor
 * What does "clustering analysis" on terms mean?
 * Database of ISIS/ISIL attacks I've found is up-to 2015, however I only have 853 tweets in 2015, and 16,557 in 2016. Is that enough data for Machine Learning and Time Series analysis?
+* ​What would be the data points for our data? How can I group the words into clusters?
 
 ## Questions To Answer Through Analysis
 * Do successful or unsuccessful attacks affect sentiment?
 * What can I learn from ISIS #hashtag campaigns?
 * My hypothesis is that ISIS sentiment becomes more aggressive as the possibility of Trump to become president becomes higher.
 * I want to do a cross-sentiment analysis between data sets on GOP Debate Twitter Sentiment AND ISIS Twitter, to see how ISIS reacts to the possibility of Trump being elected.
+* ​Do successful or unsuccessful attacks affect the sentiment. Build a time series around time of attacks.
 
 ## What I've Learned On The Way
 * Scikit-learn is machine learning in Python, efficient tool for data mining and analysis.
@@ -31,6 +33,18 @@ That word is DAESH (al-Dawlah al-Islamīyah fī al-ʻIrāq wa-al-Shām) - it sou
 >Let's fit our documents in the transform:-
 >D1 : [ 1, 0, 0, 1, 1]
 >D2 : [ 1, 1, 1, 0, 0]
+
+## Further Reading/Learning
+* GitHub proper use of "forking"
+​ *https://www.khanacademy.org/math/statistics-probability/displaying-describing-data
+* Levinstein
+* Polarity of a word
+* Network of words
+* Clustering analysis on terms
+* Levenstein Distance/Jarcovian distance
+* ​Hiercha - amount of clusters.
+* ​Dendrogram - appear very dense. need to cut the roots of the tree, to get a better visualization
+* What is "k-means"
 
 ## The Plan
 1. Calculate sentiment for each tweet
